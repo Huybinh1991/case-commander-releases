@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="140" alt="Logo CASE COMMANDER"></p>
+
 # CASE COMMANDER – Bản cài đặt và cập nhật
 
 Kho này **chỉ chứa bộ cài** của CASE COMMANDER (phần mềm Windows hỗ trợ quản lý vụ án, công việc, thời hạn, lịch công tác).
