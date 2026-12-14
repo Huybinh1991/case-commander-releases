@@ -25,3 +25,6 @@ Kiểm tra file tải về không bị sửa đổi: so mã SHA-256 trong `SHA25
 - Chỉ tải và cài khi bạn bấm **CẬP NHẬT NGAY**: kiểm tra SHA-256 → sao lưu dữ liệu → hỏi trước khi đóng → thay chương trình → hỏi trước khi mở lại. Lỗi thì tự quay về bản cũ.
 - **Không bao giờ** tự tải, tự cài, tự đóng ứng dụng, tự khởi động lại máy hay xóa dữ liệu.
 - Dữ liệu (database, sao lưu, nhật ký) nằm ở `%LOCALAPPDATA%\CASE_COMMANDER` và **không** bị đụng tới khi cập nhật hoặc gỡ cài đặt.
+
+## Quyền riêng tư
+Xem [Chính sách quyền riêng tư](privacy.md) (Privacy Policy).
